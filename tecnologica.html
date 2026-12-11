@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pulso Comercial | Guía Sencilla</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body data-page="tecnologica">
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido</a>
+
+  <!-- Encabezado común -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Ir al inicio de Pulso Comercial">
+        <span class="brand-logo" aria-hidden="true">PC</span>
+        <span class="brand-name">Pulso Comercial</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación por perfil de usuario">
+        <ul>
+          <li><a href="index.html" class="nav-link">Gestor de ventas</a></li>
+          <li><a href="tecnologica.html" class="nav-link active" aria-current="page">Guía sencilla</a></li>
+          <li><a href="movilidad.html" class="nav-link">Accesibilidad</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="movilidad.html" class="btn btn-outline btn-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          <span>Configuración</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Chips de navegación requeridos para tecnologica.html -->
+    <nav class="sub-nav" aria-label="Secciones de Guía sencilla">
+      <div class="container chips-container">
+        <a href="#bloque-guia" class="chip active">Guía</a>
+        <a href="#bloque-lista-clientes" class="chip">Clientes</a>
+        <a href="#bloque-ia-inactivos" class="chip">Sugerencias IA</a>
+        <a href="#bloque-perfil-simple" class="chip">Perfil</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido-principal" class="container main-content">
+    <!-- Saludo sencillo sin términos técnicos -->
+    <section class="hero-card" aria-labelledby="titulo-principal">
+      <div class="hero-text">
+        <h1 id="titulo-principal">¡Hola, Camila!</h1>
+        <p class="subtitle">Te ayudamos a gestionar tus clientes paso a paso.</p>
+      </div>
+      <div class="hero-actions" role="group" aria-label="Opciones principales">
+        <a href="#bloque-guia" class="btn btn-primary">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          <span>Guía</span>
+        </a>
+        <a href="#bloque-lista-clientes" class="btn btn-secondary">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+          <span>Lista de clientes</span>
+        </a>
+      </div>
+    </section>
+
+    <div id="live-feedback" class="feedback-banner hidden" role="status" aria-live="polite"></div>
+
+    <div class="stack-layout">
+      <!-- BLOQUE A: GUÍA DE USO PASO A PASO -->
+      <section id="bloque-guia" class="card" aria-labelledby="heading-guia">
+        <div class="card-header">
+          <h2 id="heading-guia">Bloque A – Guía de uso</h2>
+          <button type="button" class="btn btn-outline" id="btn-toggle-guia" aria-expanded="true" aria-controls="contenido-guia">
+            Ocultar guía
+          </button>
+        </div>
+
+        <div id="contenido-guia">
+          <!-- Indicador de progreso claro -->
+          <div class="progress-wrapper" aria-live="polite">
+            <p class="progress-label" id="texto-progreso-guia">Paso 1 de 3: Cómo registrar un cliente</p>
+            <div class="progress-bar" role="progressbar" aria-valuemin="1" aria-valuemax="3" aria-valuenow="1" id="barra-progreso-guia">
+              <div class="progress-fill" id="relleno-progreso-guia" style="width: 33.33%;"></div>
+            </div>
+          </div>
+
+          <!-- Pasos interactivos -->
+          <div class="steps-grid" id="lista-pasos-guia">
+            <article class="step-card active-step" data-step="1">
+              <span class="step-number">Paso 1</span>
+              <h3>Cómo registrar un cliente</h3>
+              <p>Escribe el nombre y el teléfono de tu cliente en el formulario y presiona el botón azul «Guardar».</p>
+              <button type="button" class="btn btn-secondary btn-ver-ejemplo" data-step="1">Ver ejemplo</button>
+            </article>
+
+            <article class="step-card" data-step="2">
+              <span class="step-number">Paso 2</span>
+              <h3>Cómo consultar la información de un cliente</h3>
+              <p>Busca el nombre en tu lista de abajo y presiona «Ver cliente» para mirar su teléfono y último pedido.</p>
+              <button type="button" class="btn btn-secondary btn-ver-ejemplo" data-step="2">Ver ejemplo</button>
+            </article>
+
+            <article class="step-card" data-step="3">
+              <span class="step-number">Paso 3</span>
+              <h3>Cómo identificar clientes inactivos</h3>
+              <p>Mira la etiqueta al lado de cada nombre. Si dice «Inactivo», significa que hace tiempo no compra.</p>
+              <button type="button" class="btn btn-secondary btn-ver-ejemplo" data-step="3">Ver ejemplo</button>
+            </article>
+          </div>
+
+          <!-- Caja visual de ejemplo interactivo -->
+          <div id="caja-ejemplo-guia" class="example-box" aria-live="polite">
+            <h4 id="titulo-ejemplo-guia">Ejemplo del Paso 1:</h4>
+            <p id="texto-ejemplo-guia">Si conoces a un comprador nuevo llamado Carlos, anota «Carlos» y su celular «987 654 321». Así nunca perderás su contacto.</p>
+            <div class="button-group">
+              <button type="button" class="btn btn-outline" id="btn-paso-anterior" disabled>Paso anterior</button>
+              <button type="button" class="btn btn-primary" id="btn-paso-siguiente">Siguiente paso</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BLOQUE B: LISTA DE CLIENTES SENCILLA (2 COLUMNAS) -->
+      <section id="bloque-lista-clientes" class="card" aria-labelledby="heading-lista-simple">
+        <div class="card-header">
+          <h2 id="heading-lista-simple">Bloque B – Lista de clientes</h2>
+          <div class="filter-buttons" role="group" aria-label="Filtrar lista de clientes">
+            <button type="button" class="btn btn-primary btn-filtro-simple active" data-filtro="todos">Todos</button>
+            <button type="button" class="btn btn-outline btn-filtro-simple" data-filtro="Activo">Activos</button>
+            <button type="button" class="btn btn-outline btn-filtro-simple" data-filtro="Inactivo">Inactivos</button>
+          </div>
+        </div>
+
+        <p class="helper-text">Aquí puedes ver quiénes compran seguido (Activo) y quiénes necesitan un saludo (Inactivo).</p>
+
+        <div class="table-responsive">
+          <table class="data-table simple-table">
+            <thead>
+              <tr>
+                <th scope="col">Cliente</th>
+                <th scope="col">Estado</th>
+              </tr>
+            </thead>
+            <tbody id="tabla-clientes-simples">
+              <!-- Se carga dinámicamente: Juan (Activo), Ana (Inactivo), María (Activo), Sebastián (Inactivo) -->
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Ficha desplegable al presionar "Ver cliente" -->
+        <div id="ficha-cliente-simple" class="collapsible-panel hidden" aria-live="polite"></div>
+      </section>
+
+      <!-- BLOQUE C: SUGERENCIAS DE IA (CLIENTES INACTIVOS) -->
+      <section id="bloque-ia-inactivos" class="card" aria-labelledby="heading-ia-inactivos">
+        <div class="ai-header">
+          <span class="ai-tag">Sugerido por IA</span>
+          <span class="ai-disclaimer">Simulación, sin datos reales</span>
+        </div>
+        <h2 id="heading-ia-inactivos">Clientes que podrías contactar</h2>
+        <p class="helper-text">El asistente revisó tu lista y encontró personas que hace tiempo no te escriben:</p>
+
+        <div id="lista-sugerencias-inactivos" class="ai-list">
+          <!-- Ana - Inactiva y Sebastián - Inactivo -->
+        </div>
+      </section>
+
+      <!-- BLOQUE PERFIL SENCILLO -->
+      <section id="bloque-perfil-simple" class="card" aria-labelledby="heading-perfil-simple">
+        <h2 id="heading-perfil-simple">Tu cuenta: Camila</h2>
+        <p>Estás usando el modo <strong>Guía sencilla</strong> con explicaciones claras y botones grandes.</p>
+        <div class="button-group">
+          <a href="movilidad.html" class="btn btn-secondary">Hacer las letras más grandes o activar voz</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Modal de confirmación reutilizable -->
+  <div id="modal-confirmacion" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-titulo" aria-describedby="modal-descripcion">
+    <div class="modal-card">
+      <h2 id="modal-titulo">Confirmar acción</h2>
+      <p id="modal-descripcion">¿Deseas confirmar esta acción?</p>
+      <div class="button-group">
+        <button type="button" class="btn btn-primary" id="modal-btn-confirmar">Sí, hacerlo</button>
+        <button type="button" class="btn btn-outline" id="modal-btn-cancelar">No, volver</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Pulso Comercial</strong> — Ayuda paso a paso para tu negocio.</p>
+      <p class="footer-note">Prototipo académico con datos ficticios y simulación de IA sin servidor.</p>
+    </div>
+  </footer>
+</body>
+</html>
